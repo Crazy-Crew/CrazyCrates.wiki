@@ -1,0 +1,6 @@
+# PlaceHolders:
+
+Plugin|Placeholder|Example
+---|---|---
+[PlaceholderAPI](https://www.spigotmc.org/resources/6245/)|`%crazycrates_<crate>%`|`%crazycrates_galactic%`
+[MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/)|`{crazycrates_<crate>}`|`{crazycrates_galactic}​`
