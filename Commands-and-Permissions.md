@@ -1,4 +1,5 @@
-#Commands:
+# Commands:
+
 Command|Permission|Description
 ---|---|---
 `/CC`|`crazycrates.access`|Opens the GUI.
