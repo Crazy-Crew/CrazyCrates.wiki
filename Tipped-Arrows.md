@@ -1,0 +1,24 @@
+## How to make a tipped arrow:
+> ` Items: `
+> 
+> ` - 'Item:440:<Potion Effect>, Amount:64, Name:Poison Arrow' `
+## Example:
+> ` Items: `
+>
+> ` - 'Item:440:POISON, Amount:64, Name:Poison Arrow' `
+
+## List of all effects:
+* FIRE_RESISTANCE
+* HARM
+* HEAL
+* INVISIBILITY
+* JUMP
+* LUCK
+* NIGHT_VISION
+* POISON
+* REGENERATION
+* SLOW
+* SPEED
+* INCREASE_DAMAGE
+* WATER_BREATHING
+* WEAKNESS
