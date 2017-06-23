@@ -1,4 +1,15 @@
-# PlaceHolders:
+## Random Number Placeholder:
+Useable places: Commands option for prizes.
+
+How to use:
+` %random%:Minimum-Maximum `
+
+Example:
+> ` Commands: `
+> 
+> ` - 'eco give %player% %random%:10000-100000' `
+
+## 3rd Party PlaceHolders:
 
 Plugin|Placeholder|Example
 ---|---|---
