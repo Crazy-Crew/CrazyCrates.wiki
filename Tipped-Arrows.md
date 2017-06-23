@@ -1,4 +1,4 @@
-# How to make a tipped arrow as a prize item:
+# 1. How to make a tipped arrow as a prize item:
 > ` Items: `
 > 
 > ` - 'Item:440:<Potion Effect>, Amount:64, Name:Poison Arrow' `
@@ -7,12 +7,12 @@
 >
 > ` - 'Item:440:POISON, Amount:64, Name:Poison Arrow' `
 
-# How to make a tipped arrow as a display item:
+# 2. How to make a tipped arrow as a display item:
 > ` DisplayItem:440:<Potion Effect> `
 ## Example:
 > ` DisplayItem:440:FIRE_RESISTANCE `
 
-# List of all effects:
+# 3. List of all effects:
 * FIRE_RESISTANCE
 * HARM
 * HEAL
