@@ -2,10 +2,11 @@
 
 Command|Permission|Description
 ---|---|---
-`/key [player]`|`crazycrates.access`|Check the amount of keys a player has.
+`/key [player]`|`crazycrates.access`|Check the number of keys a player has.
 `/cc`|`crazycrates.menu`|Opens the GUI.
 `/cc help`|`crazycrates.access`|Shows all crazy crate commands.
 `/cc reload`|`crazycrates.admin`|Reloads all the files and crates.
+`/cc additem <crate> <prize>`|`crazycrates.admin`|Add items in-game to a prize in a crate.
 `/cc list`|`crazycrates.admin`|Shows you a list of all physical crate locations and crates.
 `/cc preview <crate> [player]`|`crazycrates.admin`|Open a crate preview for a player.
 `/cc open <crate> [player]`|`crazycrates.admin`|Open a crate for a player.
