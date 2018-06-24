@@ -4,7 +4,7 @@ This is how the chance system works in Crazy Crates when finding the display ite
 
 ### Checking all prizes:
 1. Gets the next prize on the list.
-2. Checks if its [chance](https://github.com/kicjow/Crazy-Crates/wiki/_new#how-the-chancemax-range-works) is successful.
+2. Checks if its chance is successful.
 3. If is successful then it puts the prize into a winning list and if not successful it does nothing.
 4. Moves on to the next prize and goes back to step #1 until the last prize is done with.
 
