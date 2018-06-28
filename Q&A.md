@@ -1,0 +1,20 @@
+## Q1. What lines are needed in each prize so it doesn't have to be super big and full of options that I don't use?
+![](https://image.ibb.co/i2Pu0T/Screen_Shot_2018_06_28_at_10_30_15_AM.png)
+
+## Q2. The description said there are 10 different crate types but the default has only 4 crates in the [Crates folder](https://github.com/kicjow/Crazy-Crates/tree/master/crazycrates/src/main/resources/Crates)?
+There is a difference between [Crates](https://github.com/kicjow/Crazy-Crates/tree/master/crazycrates/src/main/resources/Crates) and [Crate Types](https://github.com/kicjow/Crazy-Crates/blob/master/crazycrates/src/main/resources/Crates/Basic.yml#L2). Each crate has its own CrateType: option in the crate's file to pick which one it is.
+### Crate:
+The crates are the file and control all these options: 
+* Prizes
+* The [Crate Type](https://github.com/kicjow/Crazy-Crates/blob/master/crazycrates/src/main/resources/Crates/Basic.yml#L2)
+* How the key looks
+* And more
+
+### Crate Type:
+The crate type is only how the the crate is displayed to the player.
+
+## Q3. How do I add my custom item to a prize in a crate?
+You can use the /cc additem <crate> <prize> command to add any in-game item into a prize. For more information of how this command works please [read here](https://github.com/kicjow/Crazy-Crates/wiki/In-Game-Editor-Information).
+
+## Q4. Can I and how do I add more crates to the plugin?
+Adding new crates to the plugin is easy. All you do is make a new yml file in the [Crates Folder](https://github.com/kicjow/Crazy-Crates/tree/master/crazycrates/src/main/resources/Crates). Make sure to set the name of the file to *{Crate Name}.yml*. Then just go into one of the already made [Crate Files](https://github.com/kicjow/Crazy-Crates/blob/master/crazycrates/src/main/resources/Crates/Basic.yml), and copy and paste the contents into the new file and edit away at your hearts content.
