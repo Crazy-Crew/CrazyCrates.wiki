@@ -21,3 +21,9 @@ Adding new crates to the plugin is easy. All you do is make a new yml file in th
 
 ## Q5. How does the chance system work on this plugin because it doesn't make much sense to me?
 Here is a wiki page I made explaining it: https://github.com/kicjow/Crazy-Crates/wiki/Chance-System
+
+## Q6. Is there a way to right click a block to open the Crazy Crates menu?
+Just set that block to the "Menu" crate.
+1. Look at the block.
+2. Type /cc set menu
+3. Right-click to view the crazy crates menu.
