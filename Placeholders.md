@@ -11,9 +11,18 @@ Example:
 
 ## 3rd Party PlaceHolders:
 
-Plugin|Placeholder|Example
----|---|---
-[PlaceholderAPI](https://www.spigotmc.org/resources/6245/)|`%crazycrates_<crate>%`|`%crazycrates_galactic%`
-[MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/)|`{crazycrates_<crate>}`|`{crazycrates_galactic}​`
+### [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)
+Placeholder|Example
+---|---
+`%crazycrates_<crate>%`|`%crazycrates_galactic%`
+`%crazycrates_<crate>_physical%`|`%crazycrates_galactic_physical%`
+`%crazycrates_<crate>_total%`|`%crazycrates_galactic_total%`
+
+### [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/)
+Placeholder|Example
+---|---
+`{crazycrates_<crate>}`|`{crazycrates_galactic}​`
+`{crazycrates_<crate>_physical}`|`{crazycrates_galactic_physical}​`
+`{crazycrates_<crate>_total}`|`{crazycrates_galactic_total}​`
 
 *MVdWPlaceholderAPI is needed for the placeholders to work.
