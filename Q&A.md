@@ -27,3 +27,7 @@ Just set that block to the "Menu" crate.
 1. Look at the block.
 2. Type /cc set menu
 3. Right-click to view the crazy crates menu.
+
+## Q7. When I set a Head as a crate and try and use a physical key it doesn't do anything?
+The issue is the item the key is set to. If you have the key set to an item that can be placed onto a block but that block doesn't allow some items like Trip Wire Hooks, it will cause the right click to do nothing. The issue is because of how Bukkit/Spigot registers the right click of that block. For example, since you can't put a tripwire hook onto a head it will not tell my plugin that the player right clicked that block.
+Fix: The only thing you can do to fix it at this time is to either to set the key's item to something that will allow the right click like a feather or set the crate's block to something that will allow the key like a chest.
