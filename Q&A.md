@@ -1,12 +1,12 @@
 ## Q1. What lines are needed in each prize so it doesn't have to be super big and full of options that I don't use?
 ![](https://image.ibb.co/i2Pu0T/Screen_Shot_2018_06_28_at_10_30_15_AM.png)
 
-## Q2. The description said there are 10 different crate types but the default has only 4 crates in the [Crates folder](https://github.com/kicjow/Crazy-Crates/tree/master/crazycrates/src/main/resources/Crates)?
-There is a difference between [Crates](https://github.com/kicjow/Crazy-Crates/tree/master/crazycrates/src/main/resources/Crates) and [Crate Types](https://github.com/kicjow/Crazy-Crates/blob/master/crazycrates/src/main/resources/Crates/Basic.yml#L2). Each crate has its own CrateType: option in the crate's file to pick which one it is.
+## Q2. The description said there are 10 different crate types but the default has only 4 crates in the [Crates folder](https://github.com/kicjow/Crazy-Crates/tree/master/src/main/resources/Crates)?
+There is a difference between [Crates]https://github.com/kicjow/Crazy-Crates/tree/master/src/main/resources/Crates) and [Crate Types](https://github.com/kicjow/Crazy-Crates/blob/master/src/main/resources/Crates/Basic.yml#L2). Each crate has its own CrateType: option in the crate's file to pick which one it is.
 ### Crate:
 The crates are the file and control all these options: 
 * Prizes
-* The [Crate Type](https://github.com/kicjow/Crazy-Crates/blob/master/crazycrates/src/main/resources/Crates/Basic.yml#L2)
+* The [Crate Type](https://github.com/kicjow/Crazy-Crates/blob/master/src/main/resources/Crates/Basic.yml#L2)
 * How the key looks
 * And more
 
