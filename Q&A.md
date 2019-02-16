@@ -17,7 +17,7 @@ The crate type is only how the crate is displayed to the player.
 You can use the /cc additem <crate> <prize> command to add any in-game item into a prize. For more information of how this command works please [read here](https://github.com/kicjow/Crazy-Crates/wiki/In-Game-Editor-Information).
 
 ## Q4. Can I and how do I add more crates to the plugin?
-Adding new crates to the plugin is easy. All you do is make a new yml file in the [Crates Folder](https://github.com/kicjow/Crazy-Crates/tree/master/crazycrates/src/main/resources/Crates). Make sure to set the name of the file to *{Crate Name}.yml*. Then just go into one of the already made [Crate Files](https://github.com/kicjow/Crazy-Crates/blob/master/crazycrates/src/main/resources/Crates/Basic.yml), and copy and paste the contents into the new file and edit away at your heart's content.
+Adding new crates to the plugin is easy. All you do is make a new yml file in the [Crates Folder](https://github.com/kicjow/Crazy-Crates/tree/master/src/main/resources/Crates). Make sure to set the name of the file to *{Crate Name}.yml*. Then just go into one of the already made [Crate Files](https://github.com/kicjow/Crazy-Crates/blob/master/src/main/resources/Crates/Basic.yml), and copy and paste the contents into the new file and edit away at your heart's content.
 
 ## Q5. How does the chance system work on this plugin because it doesn't make much sense to me?
 Here is a wiki page I made explaining it: https://github.com/kicjow/Crazy-Crates/wiki/Chance-System
