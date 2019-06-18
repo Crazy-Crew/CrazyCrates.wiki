@@ -18,8 +18,8 @@ You can use the /cc additem <crate> <prize> command to add any in-game item into
 
 ## Q4. Can I and how do I add more crates to the plugin?
 Adding new crates to the plugin is easy. All you do is make a new yml file in the [Crates Folder](https://github.com/badbones69/Crazy-Crates/tree/master/plugin/src/main/resources/Crates1.13-Up). Make sure to set the name of the file to *{Crate Name}.yml*. Then just go into one of the already made Crate Files, and copy and paste the contents into the new file and edit away at your heart's content.
-1.12.2- Files: https://github.com/badbones69/Crazy-Crates/tree/master/plugin/src/main/resources/Crates1.12.2-Down
-1.13+ Files: https://github.com/badbones69/Crazy-Crates/tree/master/plugin/src/main/resources/Crates1.13-Up
+- 1.12.2- Files: https://github.com/badbones69/Crazy-Crates/tree/master/plugin/src/main/resources/Crates1.12.2-Down
+- 1.13+ Files: https://github.com/badbones69/Crazy-Crates/tree/master/plugin/src/main/resources/Crates1.13-Up
 
 ## Q5. How does the chance system work on this plugin because it doesn't make much sense to me?
 Here is a wiki page I made explaining it: https://github.com/kicjow/Crazy-Crates/wiki/Chance-System
