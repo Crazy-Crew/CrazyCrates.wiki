@@ -1,0 +1,11 @@
+## List of all Crate Types:
+- Cosmic
+- CrateOnTheGo
+- CSGO
+- FireCracker
+- QuadCrate
+- QuickCrate
+- Roulette
+- War
+- Wheel
+- Wonder
