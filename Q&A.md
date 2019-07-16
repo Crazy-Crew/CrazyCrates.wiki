@@ -36,3 +36,14 @@ The issue is the item the key is set to. If you have the key set to an item that
 
 #### Fix:
 The only thing you can do to fix it at this time is to either to set the key's item to something that will allow the right-click like a feather or set the crate's block to something that will allow the key like a chest.
+
+## Q8. What does the alternative prize option do?
+The Alternative prize option is for when a player has already won a prize or already owns that prize.
+Example #1: The player already has a tag from DeluxeTags and you don't want them winning it again.
+Example #2: The player wins a rank from a crate but already has said rank.
+This is where you would want to use an alternative prize to give them something else like coins or tell them better luck next time.
+#### 1. User must have a blacklist permission to be given the alternative prize.
+This permission can be any permission you want it to be. It could be one from Deluxe Tags to check if the player already has said tag.
+#### 2. Add the alternative prize option (Add if missing)
+#### 3. Toggle it on and create the alternative prize.
+Example of [Alternative Prize](https://github.com/badbones69/Crazy-Crates/blob/688c9b04dc0829d1813e9c0541e5b98435f8d54e/plugin/src/main/resources/Crates1.13-Up/Basic.yml#L119-L141)
