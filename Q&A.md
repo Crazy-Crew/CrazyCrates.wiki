@@ -48,3 +48,7 @@ This permission can be any permission you want it to be. It could be one from De
 #### 3. Toggle it on and create the alternative prize.
 Example of [Alternative Prize](https://github.com/badbones69/Crazy-Crates/blob/688c9b04dc0829d1813e9c0541e5b98435f8d54e/plugin/src/main/resources/Crates1.13-Up/Basic.yml#L119-L141)
 #### *Note: If you are OP you will always get the main prize instead of the alternative prize so make sure to deop if testing to get an alternative prize.
+
+### Q9. Holographic Displays placeholder isn't working for key amounts.
+#### Reason:
+This is due to holographic displays not supporting per player holograms. So the placeholders will not work due to this.
