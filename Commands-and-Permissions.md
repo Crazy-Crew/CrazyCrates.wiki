@@ -2,15 +2,20 @@
 
 Command|Permission|Description
 ---|---|---
-`/key [player]`|`crazycrates.access`|Check the number of keys a player has.
+`/key`|`crazycrates.access`|Check the number of keys you have.
+`/key [player]`|`crazycrates.admin`|Check the number of keys a player has.
 `/cc`|`crazycrates.menu`|Opens the GUI.
 `/cc help`|`crazycrates.access`|Shows all crazy crate commands.
-`/cc reload`|`crazycrates.admin`|Reloads all the files and crates.
 `/cc additem <crate> <prize>`|`crazycrates.admin`|Add items in-game to a prize in a crate.
-`/cc list`|`crazycrates.admin`|Shows you a list of all physical crate locations and crates.
-`/cc preview <crate> [player]`|`crazycrates.admin`|Open a crate preview for a player.
-`/cc open <crate> [player]`|`crazycrates.admin`|Open a crate for a player.
-`/cc set [crate]`|`crazycrates.admin`|Set a block as a crate.
-`/cc tp <crate ID>`|`crazycrates.admin`|Tp to a specified physical crate.
-`/cc give <physical/virtual> <crate> [amount] [player]`|`crazycrates.admin`|Give a player a key for a specific crate.
-`/cc giveall <physical/virtual> <crate> [amount]`|`crazycrates.admin`|Give all online players a specific crate key.
+`/cc admin`|`crazycrates.admin`|Opens the Admin Keys GUI.
+`/cc list`|`crazycrates.admin`|Lists all the crates.
+`/cc open <crate> [player]`|`crazycrates.admin`|Opens a crate for a player.
+`/cc tp <location>`|`crazycrates.admin`|Teleport to a crate.
+`/cc give <physical/Virtual> <crate> [amount] [player]`|`crazycrates.admin`|Give a player keys for a Chest.
+`/cc giveall <physical/Virtual> <crate> [amount]`|`crazycrates.admin`|Gives all online players keys for a Chest.
+`/cc take <physical/Virtual> <crate> [amount] [player]`|`crazycrates.admin`|Allows you to take keys from a player.
+`/cc set <crate>`|`crazycrates.admin`|Set a block you are looking at as a crate.
+`/cc set menu`|`crazycrates.admin`|Set the block you are looking at to open the /cc GUI.
+`/cc reload`|`crazycrates.admin`|Reloads the Config and Data Files.
+`/cc set1/set2`|`crazycrates.admin`|Set position #1 or #2 for when making a new schematic for quadcrates. 1.13+ only
+`/cc save <schematic file name>`|`crazycrates.admin`|Save the new schematic file to the schematics folder. 1.13+ only
