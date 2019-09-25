@@ -53,9 +53,16 @@ Example of [Alternative Prize](https://github.com/badbones69/Crazy-Crates/blob/6
 #### Reason:
 This is due to holographic displays not supporting per player holograms. So the placeholders will not work due to this.
 
+This [extension](https://www.spigotmc.org/resources/holographicextension.18461/) will allow per player holograms however.
+
 ## Q10. How do I display heads in my crate?
 - 1.12.2 and below
 ![](https://i.imgur.com/6UeHLr7.png)
 
 - 1.13 and above
 ![](https://i.imgur.com/rGgSnFx.png)
+
+## Q11. How do I display crates as heads in /cc?
+Add the line Player: underneath Item in the top part of the crate file and switch it to the correct item ID.
+
+![](https://cdn.discordapp.com/attachments/196107841449361408/619257320312012818/unknown.png)
