@@ -65,4 +65,4 @@ This [extension](https://www.spigotmc.org/resources/holographicextension.18461/)
 ## Q11. How do I display crates as heads in /cc?
 Add the line Player: underneath Item in the top part of the crate file and switch it to the correct item ID.
 
-![](https://cdn.discordapp.com/attachments/196107841449361408/619257320312012818/unknown.png)
+![](https://i.imgur.com/JmJtuPp.png)
