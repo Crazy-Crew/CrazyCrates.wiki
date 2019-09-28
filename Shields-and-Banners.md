@@ -37,3 +37,20 @@ Example:
 Items:
   - 'Item:Shield, HALF_HORIZONTAL:RED, RHOMBUS_MIDDLE:BLACK, STRIPE_TOP:RED, STRIPE_BOTTOM:WHITE, STRIPE_MIDDLE:BLACK, CIRCLE_MIDDLE:WHITE'
 ```
+
+### RGB Example:
+This is for if you wish to use a custom color instead of preset ones by Minecraft.
+
+Example:
+```yaml
+    1:
+      DisplayName: '&a&lFancy Shield'
+      DisplayItem: 'SHIELD'
+      Patterns:
+        - 'HALF_HORIZONTAL:255,0,0'
+```
+```yaml
+Items:
+  - 'Item:Shield, HALF_HORIZONTAL:255,0,0'
+```
+*Note `255,0,0` is red in RGB.
