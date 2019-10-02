@@ -9,7 +9,7 @@ Colors: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html
 
 Patterns: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/banner/PatternType.html
 
-*Note that RGB option may not always work due to some internal stuff in MC that doesn't always let every color work.
+*Note that the RGB option may not always work due to some internal stuff in MC that doesn't always let every colorwork.
 
 ### Display Items:
 If you wish to add the colors and patterns to your shields and banners this is how you would for the Display Items.
