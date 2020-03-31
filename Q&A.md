@@ -66,3 +66,9 @@ This [extension](https://www.spigotmc.org/resources/holographicextension.18461/)
 Add the line Player: underneath Item in the top part of the crate file and switch it to the correct item ID.
 
 ![](https://i.imgur.com/JmJtuPp.png)
+
+## Q12. The translated text isn't working and showing weird symbols.
+
+The only way we have found to fix this is to add `-Dfile.encoding=UTF8` to the start command for server launch. If you are using a server host then contact them about adding it.
+
+Example: `java -server -Dfile.encoding=UTF8 -Xmx2048M -jar Craftbukkit.jar`
