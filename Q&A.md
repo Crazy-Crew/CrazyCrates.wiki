@@ -72,3 +72,11 @@ Add the line Player: underneath Item in the top part of the crate file and switc
 The only way we have found to fix this is to add `-Dfile.encoding=UTF8` to the start command for server launch. If you are using a server host then contact them about adding it.
 
 Example: `java -server -Dfile.encoding=UTF8 -Xmx2048M -jar Craftbukkit.jar`
+
+## Q13. Players can't right-click to open crate but OPs can open them just fine.
+
+The issue is from the spawn-protection option in the settings.properties file.
+Set the option to 0.
+```yaml
+spawn-protection=0
+```
