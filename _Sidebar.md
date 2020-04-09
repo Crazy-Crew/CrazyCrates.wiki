@@ -10,3 +10,5 @@
 - [Shields and Banners](https://github.com/badbones69/Crazy-Crates/wiki/Shields-and-Banners)
 - [Tipped Arrows](https://github.com/badbones69/Crazy-Crates/wiki/Tipped-Arrows)
 - [Crate Types](https://github.com/badbones69/Crazy-Crates/wiki/Crate-Types)
+### Other
+- [Potion Effects](https://github.com/badbones69/Crazy-Crates/wiki/Potion-Effect-Types)
