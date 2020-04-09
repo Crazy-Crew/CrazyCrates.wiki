@@ -13,6 +13,8 @@ Item Flags: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFl
 
 Mob Names: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html
 
+Potion Effect Names: https://github.com/badbones69/Crazy-Crates/wiki/Potion-Effect-Types
+
 ### `Item:`
 Description: 
 This option is used to set the item material and some of the items data.
@@ -24,6 +26,7 @@ Usages:
 - `Item:<Material>#<Custom Model Data>`
 - `Item:<Leather Armor/Potion>:<Color>`
 - `Item:<Leather Armor/Potion>:<Red>,<Green>,<Blue>`
+- `Item:<Potion>:<PotionEffect>`
 
 Examples:
 ```yaml
@@ -34,6 +37,7 @@ Items:
   - 'Item:Diamond_Chestplate#32'
   - 'Item:Leather_Chestplate:Blue'
   - 'Item:Leather_Chestplate:0,0,255'
+  - 'Item:Potion:Heal'
 ```
 
 1.9-1.12.2 Mob Eggs:
