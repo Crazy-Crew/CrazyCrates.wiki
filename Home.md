@@ -9,7 +9,7 @@ We have a great community discord that has staff willing to help you and figure 
 Looking for our SpigotMC page? [Look no further!](https://www.spigotmc.org/resources/crazy-crates.17599/)
 
 ## Bugs / Issues
-Have an issue or bug? Please visit the Discord above or go to the [issues tab](https://github.com/badbones69/Crazy-Auctions/issues) to submit an issue and we will try to work as quickly as we can to get to your submission!
+Have an issue or bug? Please visit the Discord above or go to the [issues tab](https://github.com/badbones69/Crazy-Crates/issues) to submit an issue and we will try to work as quickly as we can to get to your submission!
 
 ### Other Resources by BadBones69
 
