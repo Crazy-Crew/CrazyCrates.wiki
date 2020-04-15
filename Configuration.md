@@ -168,3 +168,6 @@ Settings:
     - 'Slot:54, Item:BLACK_STAINED_GLASS_PANE, Name: ' 
 ```
 </details>
+<br>
+<br>
+<div align="center"><a href="https://github.com/badbones69/Crazy-Crates/wiki/Installation">⟵ Previous [Installation]</a> | <a href="https://github.com/badbones69/Crazy-Crates/wiki/Creating New Crates">Next [Creating New Crates] ⟶</a></div>
