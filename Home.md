@@ -2,7 +2,7 @@
 Use the sidebar to the right to find the topic you're looking for!
 
 ## Discord Support
-We have a great community discord that has staff willing to help you and figure out your issues! [Join today!](https://discord.gg/vKFnSFk)
+We have a great community discord that has staff willing to help you and figure out your issues! [Join today!](https://discord.gg/MCuz8JG)
 
 (Please remember we are not **always** at our computers but we try to help when possible!)
 ## SpigotMC
