@@ -14,9 +14,9 @@ Command|Permission|Description
 `/cc open <crate> [player]`|`crazycrates.open.other`|Tries to open a crate for a player if they have a key.
 `/cc forceopen <crate> [player]`|`crazycrates.admin`|Opens a crate for a player for free.
 `/cc tp <location>`|`crazycrates.admin`|Teleport to a crate.
-`/cc give <physical/Virtual> <crate> [amount] [player]`|`crazycrates.admin`|Give a key(s) to a player to use on a crate.
-`/cc giveall <physical/Virtual> <crate> [amount]`|`crazycrates.admin`|Gives all online players keys to use on a crate.
-`/cc take <physical/Virtual> <crate> [amount] [player]`|`crazycrates.admin`|Allows you to take keys from a player.
+`/cc give <Physical/Virtual> <crate> [amount] [player]`|`crazycrates.admin`|Give a key(s) to a player to use on a crate.
+`/cc giveall <Physical/Virtual> <crate> [amount]`|`crazycrates.admin`|Gives all online players keys to use on a crate.
+`/cc take <Physical/Virtual> <crate> [amount] [player]`|`crazycrates.admin`|Allows you to take keys from a player.
 `/cc transfer <crate> <player> <amount>`|`crazycrates.transfer`|Allows players to send virtual keys to another player.
 `/cc set <crate>`|`crazycrates.admin`|Set a block you are looking at as the specified crate.
 `/cc set menu`|`crazycrates.admin`|Set the block you are looking at to open the primary (/cc) crate menu.
