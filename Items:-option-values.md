@@ -1,19 +1,14 @@
 ## List of all values that can be used in the `Items:` option
 
 ### Useful Links:
-Material Names:
-- 1.12.2-: http://badbones69.com/javadocs/1.12.2/org/bukkit/Material.html
-- 1.13+: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+* [Material Names (1.12.2 & Below)](http://badbones69.com/javadocs/1.12.2/org/bukkit/Material.html)
+* [Material Names (1.13 & Above)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 
-Enchantment Names: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html
-
-Leather/Potion Color Names: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html
-
-Item Flags: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html
-
-Mob Names: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html
-
-Potion Effect Names: https://github.com/badbones69/Crazy-Crates/wiki/Potion-Effect-Types
+* [Enchantment Names](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) 
+* [Leather/Potion Color Names](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html)
+* [Item Flags](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html)
+* [Mob Names](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
+* [Potion Effect Names](https://github.com/badbones69/Crazy-Crates/wiki/Potion-Effect-Types)
 
 ### `Item:`
 Description: 
@@ -150,4 +145,4 @@ Items:
 ```
 
 ### `Patterns`
-Wiki Page: https://github.com/badbones69/Crazy-Crates/wiki/Shields-and-Banners
+(Wiki Page: Banner Patterns](https://github.com/badbones69/Crazy-Crates/wiki/Shields-and-Banners)
