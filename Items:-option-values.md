@@ -145,4 +145,4 @@ Items:
 ```
 
 ### `Patterns`
-(Wiki Page: Banner Patterns](https://github.com/badbones69/Crazy-Crates/wiki/Shields-and-Banners)
+[Wiki Page: Banner Patterns](https://github.com/badbones69/Crazy-Crates/wiki/Shields-and-Banners)
