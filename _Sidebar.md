@@ -13,4 +13,4 @@
 ### Other
 - [Potion Effects](https://github.com/badbones69/Crazy-Crates/wiki/Potion-Effect-Types)
 ### Legacy
-- [Old Commands and Permissions](https://github.com/badbones69/Crazy-Crates/wiki/Commands-and-Permissions)
+- [Old Commands and Permissions](https://github.com/badbones69/Crazy-Crates/wiki/Old-Commands-and-Permissions)
