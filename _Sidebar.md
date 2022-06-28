@@ -12,3 +12,5 @@
 - [Crate Types](https://github.com/badbones69/Crazy-Crates/wiki/Crate-Types)
 ### Other
 - [Potion Effects](https://github.com/badbones69/Crazy-Crates/wiki/Potion-Effect-Types)
+### Legacy
+- [Old Commands and Permissions](https://github.com/badbones69/Crazy-Crates/wiki/Commands-and-Permissions)
