@@ -19,7 +19,6 @@ Command|Permission|Description
 `/cc giveall <Physical/Virtual> <crate> [amount]`|`crazycrates.command.admin.giveall`|Gives all online players keys to use on a crate.
 `/cc take <Physical/Virtual> <crate> [amount] [player]`|`crazycrates.command.admin.takekey`|Allows you to take keys from a player.
 `/cc set <crate>`|`crazycrates.command.admin.set`|Set a block you are looking at as the specified crate.
-`/cc set menu`|`crazycrates.command.admin.setmenu`|Set the block you are looking at to open the primary (/cc) crate menu.
 `/cc reload`|`crazycrates.command.admin.reload`|Reloads the configuration and data files.
 `/cc convert`|`crazycrates.command.admin.convert`|Tries to convert supported plugin's crate files into crazy crate's crate files.
 `/cc set1/set2`|`crazycrates.command.admin.schematic.set`|Set position #1 or #2 for when making a new schematic for quadcrates. **1.13+ only**
