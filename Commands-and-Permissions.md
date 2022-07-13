@@ -8,7 +8,7 @@ Command|Permission|Description
 `/cc`|`crazycrates.command.player.menu`|Opens the primary crate menu.
 `/cc help`|`crazycrates.command.player.help`|Shows all player commands CrazyCrates.
 `/cc additem <crate> <prize>`|`crazycrates.command.admin.additem`|Add items in-game to a prize in a crate.
-`/cc admin`|`crazycrates.command.admin.menu`|Opens the Admin Keys GUI.
+`/cc admin`|`crazycrates.command.admin.access`|Opens the Admin Keys GUI.
 `/cc preview <crate> [player]`|`crazycrates.command.admin.preview`|Opens the preview of a crate for a player.
 `/cc list`|`crazycrates.command.admin.list`|Displays a list of all crates.
 `/cc open <crate>`|`crazycrates.command.admin.open`|Tries to open a crate for the player if they have a key.
