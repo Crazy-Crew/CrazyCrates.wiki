@@ -6,7 +6,8 @@ Command|Permission|Description
 `/key [player]`|`crazycrates.command.player.key.others`|Check the number of keys a player has.
 `/cc transfer <crate> <player> <amount>`|`crazycrates.command.player.transfer`|Allows players to send virtual keys to another player.
 `/cc`|`crazycrates.command.player.menu`|Opens the primary crate menu.
-`/cc help`|`crazycrates.command.player.help`|Shows all player commands CrazyCrates.
+`/cc help`|`crazycrates.command.player.help`|Shows all player commands for CrazyCrates.
+`/cc admin-help`|`crazycrates.command.admin.help`|Shows all admin commands for CrazyCrates.
 `/cc additem <crate> <prize>`|`crazycrates.command.admin.additem`|Add items in-game to a prize in a crate.
 `/cc admin`|`crazycrates.command.admin.access`|Opens the Admin Keys GUI.
 `/cc preview <crate> [player]`|`crazycrates.command.admin.preview`|Opens the preview of a crate for a player.
