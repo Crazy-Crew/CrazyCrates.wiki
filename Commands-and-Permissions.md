@@ -12,7 +12,7 @@ Command|Permission|Description
 `/cc admin`|`crazycrates.command.admin.access`|Opens the Admin Keys GUI.
 `/cc preview <crate> [player]`|`crazycrates.command.admin.preview`|Opens the preview of a crate for a player.
 `/cc list`|`crazycrates.command.admin.list`|Displays a list of all crates.
-`/cc open <crate>`|`crazycrates.command.admin.open`|Tries to open a crate for the player if they have a key.
+`/cc open <crate>`|`crazycrates.command.admin.open`|Tries to open a crate for yourself if you have a key.
 `/cc open-others <crate> [player]`|`crazycrates.command.admin.open.others`|Tries to open a crate for a player if they have a key.
 `/cc forceopen <crate> [player]`|`crazycrates.command.admin.forceopen`|Opens a crate for a player for free.
 `/cc tp <location>`|`crazycrates.command.admin.teleport`|Teleport to a crate.
