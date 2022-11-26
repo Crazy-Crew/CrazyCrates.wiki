@@ -24,6 +24,7 @@ Command|Permission|Description
 `/cc convert`|`crazycrates.command.admin.convert`|Tries to convert supported plugin's crate files into crazy crate's crate files.
 `/cc set1/set2`|`crazycrates.command.admin.schematic.set`|Set position #1 or #2 for when making a new schematic for quadcrates. **1.13+ only**
 `/cc save <schematic file name>`|`crazycrates.command.admin.schematic.save`|Save the new schematic file to the schematics folder. **1.13+ only**
+`/cc mass-open <amount>`|`crazycrates.command.admin.massopen`|Mass opens crates. Defaults to 10 but can be changed in the crate config files.
 
 # Permissions
 Wildcard|Description
