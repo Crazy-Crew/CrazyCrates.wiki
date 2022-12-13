@@ -1,16 +1,16 @@
 ### General
-- [Commands and Permissions](https://github.com/badbones69/Crazy-Crates/wiki/Commands-and-Permissions)
-- [Placeholders](https://github.com/badbones69/Crazy-Crates/wiki/Placeholders)
-- [In-Game Editor](https://github.com/badbones69/Crazy-Crates/wiki/In-Game-Editor-Information)
-- [Language Files](https://github.com/badbones69/Crazy-Crates/wiki/Language-Files)
-- [Q&A](https://github.com/badbones69/Crazy-Crates/wiki/Q&A)
+- [Commands and Permissions](https://github.com/Crazy-Crew/CrazyCrates/wiki/Commands-and-Permissions)
+- [Placeholders](https://github.com/Crazy-Crew/CrazyCrates/wiki/Placeholders)
+- [In-Game Editor](https://github.com/Crazy-Crew/CrazyCrates/wiki/In-Game-Editor-Information)
+- [Language Files](https://github.com/Crazy-Crew/CrazyCrates/wiki/Language-Files)
+- [Q&A](https://github.com/Crazy-Crew/CrazyCrates/wiki/Q&A)
 ### Crate File Info
-- [Chance System](https://github.com/badbones69/Crazy-Crates/wiki/Chance-System)
-- [Items: options](https://github.com/badbones69/Crazy-Crates/wiki/Items:-option-values)
-- [Shields and Banners](https://github.com/badbones69/Crazy-Crates/wiki/Shields-and-Banners)
-- [Tipped Arrows](https://github.com/badbones69/Crazy-Crates/wiki/Tipped-Arrows)
-- [Crate Types](https://github.com/badbones69/Crazy-Crates/wiki/Crate-Types)
+- [Chance System](https://github.com/Crazy-Crew/CrazyCrates/wiki/Chance-System)
+- [Items: options](https://github.com/Crazy-Crew/CrazyCrates/wiki/Items:-option-values)
+- [Shields and Banners](https://github.com/Crazy-Crew/CrazyCrates/wiki/Shields-and-Banners)
+- [Tipped Arrows](https://github.com/Crazy-Crew/CrazyCrates/wiki/Tipped-Arrows)
+- [Crate Types](https://github.com/Crazy-Crew/CrazyCrates/wiki/Crate-Types)
 ### Other
-- [Potion Effects](https://github.com/badbones69/Crazy-Crates/wiki/Potion-Effect-Types)
+- [Potion Effects](https://github.com/Crazy-Crew/CrazyCrates/wiki/Potion-Effect-Types)
 ### Legacy
-- [Old Commands and Permissions](https://github.com/badbones69/Crazy-Crates/wiki/Old-Commands-and-Permissions)
+- [Old Commands and Permissions](https://github.com/Crazy-Crew/CrazyCrates/wiki/Old-Commands-and-Permissions)
