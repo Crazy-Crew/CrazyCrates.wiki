@@ -11,7 +11,7 @@
 - [Tipped Arrows](https://github.com/Crazy-Crew/CrazyCrates/wiki/Tipped-Arrows)
 - [Crate Types](https://github.com/Crazy-Crew/CrazyCrates/wiki/Crate-Types)
 ### Developer API
-- [API Usage](https://github.com/Crazy-Crew/CrazyCrates/wiki/Developer-API
+- [API Usage](https://github.com/Crazy-Crew/CrazyCrates/wiki/Developer-API)
 ### Other
 - [Potion Effects](https://github.com/Crazy-Crew/CrazyCrates/wiki/Potion-Effect-Types)
 ### Legacy
