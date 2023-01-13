@@ -12,8 +12,8 @@ Example:
 ## 3rd Party PlaceHolders:
 
 ### Holographic Extension
-- https://www.spigotmc.org/resources/holographicextension.18461/ > 1.8.8-1.15.2
-- https://www.spigotmc.org/resources/holographic-placeholders-holoextension.64535/ 1.16.5-1.19.3
+- https://www.spigotmc.org/resources/holographicextension.18461/ » 1.8.8-1.15.2
+- https://www.spigotmc.org/resources/holographic-placeholders-holoextension.64535/ » 1.16.5-1.19.3
 <br>
 
 Placeholder|Example
