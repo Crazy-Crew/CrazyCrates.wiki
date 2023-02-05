@@ -62,7 +62,7 @@ dependencies {
 
 ```xml
 <repository>
-  <id>crazycrew</id>
+  <id>crazycrew-repo-releases</id>
   <url>https://repo.crazycrew.us/releases</url>
 </repository>
 ```
