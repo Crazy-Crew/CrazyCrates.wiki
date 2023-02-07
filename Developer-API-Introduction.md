@@ -30,7 +30,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compileOnly "com.badbones69.crazycrates:crazycrates:1.11.12"
+    compileOnly "com.badbones69.crazycrates:crazycrates-api:1.11.14"
 }
 ```
 </details>
@@ -49,7 +49,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compileOnly("com.badbones69.crazycrates", "crazycrates", "1.11.12")
+    compileOnly("com.badbones69.crazycrates", "crazycrates-api", "1.11.14")
 }
 ```
 </details>
@@ -62,7 +62,7 @@ dependencies {
 
 ```xml
 <repository>
-  <id>crazycrew-repo-releases</id>
+  <id>crazycrew-releases</id>
   <url>https://repo.crazycrew.us/releases</url>
 </repository>
 ```
@@ -70,8 +70,8 @@ dependencies {
 ```xml
 <dependency>
   <groupId>com.badbones69.crazycrates</groupId>
-  <artifactId>crazycrates</artifactId>
-  <version>1.11.12</version>
+  <artifactId>crazycrates-api</artifactId>
+  <version>1.11.14</version>
  </dependency>
 ```
 </details>
