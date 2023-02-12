@@ -6,8 +6,8 @@ We have a great community discord that has staff willing to help you and figure 
 
 (Please remember we are not **always** at our computers but we try to help when possible!)
 
-## Modrinth
-Our Modrinth page is located @ [Modrinth](https://modrinth.com/plugin/crazycrates)
+## Download Page
+<a href="https://modrinth.com/plugin/crazycrates">![Modrinth](https://raw.githubusercontent.com/intergrav/devins-badges/v3/assets/cozy/available/modrinth_64h.png)</a>
 
 ## Bugs / Issues
 Have an issue or bug? Please visit the Discord above or go to the [issues tab](https://github.com/Crazy-Crew/CrazyCrates/issues) to submit an issue and we will try to work as quickly as we can to get to your submission!
