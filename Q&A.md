@@ -2,11 +2,11 @@
 ![](https://i.imgur.com/9DCHETm.png)
 
 ## Q2. The description said there are 10 different crate types but the default has only 4 crates in the Crates folder?
-There is a difference between [Crates](https://github.com/badbones69/Crazy-Crates/tree/master/plugin/src/main/resources/Crates1.13-Up) and [Crate Types](https://github.com/badbones69/Crazy-Crates/wiki/Crate-Types). Each crate has its own CrateType: option in the crate's file to pick which one it is.
+There is a difference between [Crates](https://github.com/Crazy-Crew/CrazyCrates/tree/main/platforms/paper/src/main/resources/crates) and [Crate Types](https://github.com/Crazy-Crew/CrazyCrates/wiki/Crate-Types). Each crate has its own CrateType: option in the crate's file to pick which one it is.
 ### Crate:
 The crates are the file and control all these options: 
 * Prizes
-* The [Crate Type](https://github.com/badbones69/Crazy-Crates/wiki/Crate-Types)
+* The [Crate Type](https://github.com/Crazy-Crew/CrazyCrates/wiki/Crate-Types)
 * How the key looks
 * And more
 
@@ -14,15 +14,14 @@ The crates are the file and control all these options:
 The crate type is only how the crate is displayed to the player.
 
 ## Q3. How do I add my custom item to a prize in a crate?
-You can use the /cc additem <crate> <prize> command to add any in-game item into a prize. For more information on how this command works please [read here](https://github.com/kicjow/Crazy-Crates/wiki/In-Game-Editor-Information).
+You can use the /cc additem <crate> <prize> command to add any in-game item into a prize. For more information on how this command works please [read here](https://github.com/Crazy-Crew/CrazyCrates/wiki/In-Game-Editor-Information).
 
 ## Q4. Can I and how do I add more crates to the plugin?
 Adding new crates to the plugin is easy. All you do is make a new yml file in the [Crates Folder](https://github.com/badbones69/Crazy-Crates/tree/master/plugin/src/main/resources/Crates1.13-Up). Make sure to set the name of the file to *{Crate Name}.yml*. Then just go into one of the already made Crate Files, and copy and paste the contents into the new file and edit away at your heart's content.
-- 1.12.2- Files: https://github.com/badbones69/Crazy-Crates/tree/master/plugin/src/main/resources/Crates1.12.2-Down
-- 1.13+ Files: https://github.com/badbones69/Crazy-Crates/tree/master/plugin/src/main/resources/Crates1.13-Up
+- https://github.com/Crazy-Crew/CrazyCrates/tree/main/platforms/paper/src/main/resources/crates
 
 ## Q5. How does the chance system work on this plugin because it doesn't make much sense to me?
-Here is a wiki page I made explaining it: https://github.com/kicjow/Crazy-Crates/wiki/Chance-System
+Here is a wiki page I made explaining it: https://github.com/Crazy-Crew/CrazyCrates/wiki/Chance-System
 
 ## Q6. Is there a way to right-click a block to open the Crazy Crates menu?
 Just set that block to the "Menu" crate.
@@ -46,7 +45,7 @@ This is where you would want to use an alternative prize to give them something 
 This permission can be any permission you want it to be. It could be one from Deluxe Tags to check if the player already has said tag.
 #### 2. Add the alternative prize option (Add if missing)
 #### 3. Toggle it on and create the alternative prize.
-Example of [Alternative Prize](https://github.com/badbones69/Crazy-Crates/blob/688c9b04dc0829d1813e9c0541e5b98435f8d54e/plugin/src/main/resources/Crates1.13-Up/Basic.yml#L119-L141)
+Example of [Alternative Prize](https://github.com/Crazy-Crew/CrazyCrates/blob/14f78bca2a251464088cdc0f3bef04b949f3685f/platforms/paper/src/main/resources/crates/CrateExample.yml#L150)
 #### *Note: If you are OP you will always get the main prize instead of the alternative prize so make sure to deop if testing to get an alternative prize.
 
 ## Q9. Holographic Displays placeholder isn't working for key amounts.
@@ -72,6 +71,8 @@ Add the line Player: underneath Item in the top part of the crate file and switc
 The only way we have found to fix this is to add `-Dfile.encoding=UTF8` to the start command for server launch. If you are using a server host then contact them about adding it.
 
 Example: `java -server -Dfile.encoding=UTF8 -Xmx2048M -jar Craftbukkit.jar`
+
+https://flags.sh/ -> Use me to generate startup flags.
 
 ## Q13. Players can't right-click to open crate but OPs can open them just fine.
 
