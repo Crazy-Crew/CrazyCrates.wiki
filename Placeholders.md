@@ -13,7 +13,7 @@ Example:
 
 ### If you are using HolographicDisplays & placeholders are not working. Try these plugins!
 
->$\color{#cf8313}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Warning}$<br>
+>$\color{#cf8313}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize   Warning}$<br>
 > These are untested and I cannot guarantee these will work. Please try switching to DecentHolograms!
 
 - https://www.spigotmc.org/resources/holographicextension.18461/ » 1.8.8-1.15.2
