@@ -30,7 +30,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compileOnly "com.badbones69.crazycrates:crazycrates-api:1.11.14"
+    compileOnly "com.badbones69.crazycrates:crazycrates-api:1.11.14.3"
 }
 ```
 </details>
@@ -49,7 +49,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compileOnly("com.badbones69.crazycrates", "crazycrates-api", "1.11.14")
+    compileOnly("com.badbones69.crazycrates", "crazycrates-api", "1.11.14.3")
 }
 ```
 </details>
@@ -71,7 +71,7 @@ dependencies {
 <dependency>
   <groupId>com.badbones69.crazycrates</groupId>
   <artifactId>crazycrates-api</artifactId>
-  <version>1.11.14</version>
+  <version>1.11.14.3</version>
  </dependency>
 ```
 </details>
