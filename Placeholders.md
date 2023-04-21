@@ -9,7 +9,7 @@ Example:
 > 
 > ` - 'eco give %player% %random%:10000-100000' `
 
-## 3rd Party PlaceHolders:
+## 3rd Party Placeholders:
 
 ### If you are using HolographicDisplays & placeholders are not working. Try these plugins!
 
@@ -20,17 +20,19 @@ Example:
 - https://www.spigotmc.org/resources/holographic-placeholders-holoextension.64535/ » 1.16.5-1.19.3
 <br>
 
-Placeholder|Example
----|---
-`%crazycrates_<crate>%`|`%crazycrates_galactic%`
-`%crazycrates_<crate>_physical%`|`%crazycrates_galactic_physical%`
-`%crazycrates_<crate>_total%`|`%crazycrates_galactic_total%`
+_The first table assumes you are using PlaceholderAPI to parse placeholders._
+
+Placeholder|Example|Description
+---|---|---
+`%crazycrates_<crate>%`|`%crazycrates_galactic%`|Returns the amount of virtual keys a player has.
+`%crazycrates_<crate>_physical%`|`%crazycrates_galactic_physical%`|Returns the amount of physical keys a player has in their inventory.
+`%crazycrates_<crate>_total%`|`%crazycrates_galactic_total%`|Returns the total amount of virtual AND physical keys a player has.
 
 ### [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/11182/) *Only used for [Legacy Versions](https://modrinth.com/plugin/crazycrates/versions?g=1.8.8,1.12.2,1.16.5)*
-Placeholder|Example
----|---
-`{crazycrates_<crate>}`|`{crazycrates_galactic}​`
-`{crazycrates_<crate>_physical}`|`{crazycrates_galactic_physical}​`
-`{crazycrates_<crate>_total}`|`{crazycrates_galactic_total}​`
+Placeholder|Example|Description
+---|---|---
+`{crazycrates_<crate>}`|`{crazycrates_galactic}​`|Returns the amount of virtual keys a player has.
+`{crazycrates_<crate>_physical}`|`{crazycrates_galactic_physical}​`|Returns the amount of physical keys a player has in their inventory.
+`{crazycrates_<crate>_total}`|`{crazycrates_galactic_total}​`|Returns the total amount of virtual AND physical keys a player has.
 
 *MVdWPlaceholderAPI is needed for the placeholders to work.
