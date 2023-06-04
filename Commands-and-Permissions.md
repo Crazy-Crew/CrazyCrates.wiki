@@ -30,7 +30,7 @@ Command|Permission|Description
 # Other
 Node|Description
 ---|---
-`crazycrates.exclude.player.giveall.*`|`Prevents you from getting keys when using giveall.`
+`crazycrates.exclude.player.giveall`|`Prevents you from getting keys when using giveall.`
 
 # Permissions
 Wildcard|Description
