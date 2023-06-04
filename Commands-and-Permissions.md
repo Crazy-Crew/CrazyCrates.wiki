@@ -27,6 +27,11 @@ Command|Permission|Description
 `/cc mass-open <amount>`|`crazycrates.command.admin.massopen`|Mass opens crates. Defaults to 10 but can be changed in the crate config files.
 `/cc give-random <virtual/physical> <amount> <player>`|`crazycrates.command.admin.giverandomkey`|Gives a random key out of all the crates available.
 
+# Other
+Node|Description
+---|---
+`crazycrates.exclude.player.giveall.*`|`Prevents you from getting keys when using giveall.`
+
 # Permissions
 Wildcard|Description
 ---|---
