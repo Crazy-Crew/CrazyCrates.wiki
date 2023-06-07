@@ -10,6 +10,8 @@
 - [Shields and Banners](https://github.com/Crazy-Crew/CrazyCrates/wiki/Shields-and-Banners)
 - [Tipped Arrows](https://github.com/Crazy-Crew/CrazyCrates/wiki/Tipped-Arrows)
 - [Crate Types](https://github.com/Crazy-Crew/CrazyCrates/wiki/Crate-Types)
+### Examples
+- [CrateExample.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/Example-Crate-File)
 ### Developer API
 - [API Intro](https://github.com/Crazy-Crew/CrazyCrates/wiki/Developer-API-Introduction)
 - [API Usage](https://github.com/Crazy-Crew/CrazyCrates/wiki/Developer-API-Usage)
