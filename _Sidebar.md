@@ -11,7 +11,7 @@
 - [Tipped Arrows](https://github.com/Crazy-Crew/CrazyCrates/wiki/Tipped-Arrows)
 - [Crate Types](https://github.com/Crazy-Crew/CrazyCrates/wiki/Crate-Types)
 ### Examples
-- [CrateExample.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/Example-Crate-File)
+- [CSGO-Default.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/CSGO-Preview)
 - [QuadCrate.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/QuadCrate-Preview)
 - [CosmicCrate.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/CosmicCrate-Preview)
 ### Developer API
