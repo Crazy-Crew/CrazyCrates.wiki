@@ -13,6 +13,7 @@
 ### Examples
 - [CrateExample.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/Example-Crate-File)
 - [QuadCrate.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/QuadCrate-Preview)
+- [CosmicCrate.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/CosmicCrate-Preview)
 ### Developer API
 - [API Intro](https://github.com/Crazy-Crew/CrazyCrates/wiki/Developer-API-Introduction)
 - [API Usage](https://github.com/Crazy-Crew/CrazyCrates/wiki/Developer-API-Usage)
