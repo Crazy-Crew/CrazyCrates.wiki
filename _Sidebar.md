@@ -11,7 +11,7 @@
 - [Tipped Arrows](https://github.com/Crazy-Crew/CrazyCrates/wiki/Tipped-Arrows)
 - [Crate Types](https://github.com/Crazy-Crew/CrazyCrates/wiki/Crate-Types)
 ### Examples
-- [DefaultExample.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/Example-Preview)
+- [Example.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/Example-Preview)
 - [QuadCrate.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/QuadCrate-Preview)
 - [CosmicCrate.yml](https://github.com/Crazy-Crew/CrazyCrates/wiki/CosmicCrate-Preview)
 ### Developer API
