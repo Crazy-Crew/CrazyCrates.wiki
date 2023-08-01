@@ -1,3 +1,4 @@
+# Wiki is migrating to https://docs.crazycrew.us/crazycrates/home
 This is how the chance system works in Crazy Crates when finding the display item or final prize of a crate.
 
 **Don't use actual Decimals in the Chance option as that is what the Max Range is meant for.**
