@@ -1,4 +1,5 @@
-# Commands:
+# Wiki is migrating to https://docs.crazycrew.us/crazycrates/home
+## Commands:
 
 Command|Permission|Description
 ---|---|---
