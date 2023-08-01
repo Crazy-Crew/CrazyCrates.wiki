@@ -1,3 +1,4 @@
+# Wiki is migrating to https://docs.crazycrew.us/crazycrates/home
 ```yaml
 Crate:
   CrateType: Cosmic
