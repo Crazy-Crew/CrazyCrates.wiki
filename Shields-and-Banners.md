@@ -1,4 +1,5 @@
-# How to Add color and patterns to your shields and banners:
+# Wiki is migrating to https://docs.crazycrew.us/crazycrates/home
+## How to Add color and patterns to your shields and banners:
 
 ### Usage and info:
 Usage: `<Pattern>:<Color>`
