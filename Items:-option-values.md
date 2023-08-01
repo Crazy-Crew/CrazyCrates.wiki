@@ -1,3 +1,4 @@
+# Wiki is migrating to https://docs.crazycrew.us/crazycrates/home
 ## List of all values that can be used in the `Items:` option
 
 ### Useful Links:
