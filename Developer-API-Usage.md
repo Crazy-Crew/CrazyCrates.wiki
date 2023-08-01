@@ -1,0 +1,1 @@
+# Wiki is migrating to https://docs.crazycrew.us/crazycrates/home
