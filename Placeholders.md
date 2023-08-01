@@ -1,3 +1,4 @@
+# Wiki is migrating to https://docs.crazycrew.us/crazycrates/home
 ## Random Number Placeholder:
 Useable places: Commands option for prizes.
 
