@@ -1,3 +1,4 @@
+# Wiki is migrating to https://docs.crazycrew.us/crazycrates/home
 ```yaml
 Crate:
   # Type of crate -> CSGO/QuadCrate/QuickCrate/Roulette/CrateOnTheGo/FireCracker/Wonder/Wheel/War
