@@ -1,3 +1,4 @@
+# Wiki is migrating to https://docs.crazycrew.us/crazycrates/home
 This is a list of all the potion effects that can't be used on an item.
 
 ## Potion Effects:
